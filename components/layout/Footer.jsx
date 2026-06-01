@@ -16,7 +16,6 @@ import {
     FiPhone,
     FiMail,
     FiMapPin,
-    FiArrowUpRight,
     FiInstagram,
     FiFacebook,
     FiMessageCircle,
@@ -295,32 +294,74 @@ export default function Footer() {
                 {/* BOTTOM BAR */}
                 {/* ================================= */}
 
-                <div className="flex flex-col gap-6 border-t border-white/10 py-8 text-center md:flex-row md:items-center md:justify-between md:text-left">
+                <div className="flex flex-col gap-8 border-t border-white/10 py-8 text-center md:flex-row md:items-center md:justify-between md:text-left">
 
-                    {/* Left */}
+                    {/* Left - Copyright */}
                     <p className="text-xs leading-7 text-white/40 md:text-sm">
-
                         © {new Date().getFullYear()} Shree Swami Samartha Tours & Travels.
+                        <br className="hidden md:block" />
                         All rights reserved.
                     </p>
 
-                    {/* Right */}
+
+                    {/* Center - Legal Links */}
+                    <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+
+                        <a
+                            href="/privacy-policy"
+                            className="text-xs text-white/40 transition duration-300 hover:text-yellow-400"
+                        >
+                            Privacy Policy
+                        </a>
+
+
+                        <span className="hidden text-white/20 md:block">
+                            |
+                        </span>
+
+
+                        <a
+                            href="/terms-and-conditions"
+                            className="text-xs text-white/40 transition duration-300 hover:text-yellow-400"
+                        >
+                            Terms & Conditions
+                        </a>
+
+
+                        <span className="hidden text-white/20 md:block">
+                            |
+                        </span>
+
+
+                        <a
+                            href="/disclaimer"
+                            className="text-xs text-white/40 transition duration-300 hover:text-yellow-400"
+                        >
+                            Disclaimer
+                        </a>
+
+                    </div>
+
+
+                    {/* Right - Developer Credit */}
                     <div className="flex flex-col items-center gap-2 md:items-end">
 
                         <p className="text-[11px] uppercase tracking-[0.25em] text-white/35">
-
                             Designed & Developed By
                         </p>
+
 
                         <a
                             href="https://omradixsolutions.in"
                             target="_blank"
-                            className="text-sm text-yellow-400 transition hover:text-yellow-300"
+                            rel="noopener noreferrer"
+                            className="text-sm font-medium text-yellow-400 transition hover:text-yellow-300"
                         >
-
                             OmradixSolutions.in
                         </a>
+
                     </div>
+
                 </div>
             </div>
         </footer>
