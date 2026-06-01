@@ -277,11 +277,11 @@ export default function Footer() {
                                     </p>
 
                                     <a
-                                        href="mailto:samarthatours.in@gmail.com"
+                                        href="mailto:samarthajourneys.com"
                                         className="mt-2 block text-sm text-white/70 transition hover:text-yellow-400"
                                     >
 
-                                        samarthatours.in@gmail.com
+                                        samarthajourneys.com
                                     </a>
                                 </div>
                             </div>
