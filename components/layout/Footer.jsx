@@ -9,6 +9,7 @@
  */
 
 import Link from "next/link";
+import Image from "next/image";
 
 import { motion } from "framer-motion";
 
@@ -90,17 +91,37 @@ export default function Footer() {
 
                     <div>
 
-                        <h3 className="text-2xl font-light leading-tight text-white">
+                        <div className="flex items-center gap-4">
 
-                            Shree Swami
-                            <span className="block italic text-yellow-400">
-                                Samartha
-                            </span>
+                            {/* Logo */}
+                            <div className="relative h-20 w-20 overflow-hidden rounded-full">
+                                <Image
+                                    src="/images/logo.png"
+                                    alt="Shree Swami Samartha Tours & Travels Logo"
+                                    fill
+                                    priority
+                                    className="object-contain"
+                                />
+                            </div>
 
-                            <span className="mt-2 block text-lg text-white/70">
-                                Tours & Travels
-                            </span>
-                        </h3>
+
+                            {/* Brand Text */}
+                            <h3 className="text-2xl font-light leading-tight text-white">
+
+                                Shree Swami
+
+                                <span className="block italic text-yellow-400">
+                                    Samartha
+                                </span>
+
+
+                                <span className="mt-2 block text-lg text-white/70">
+                                    Tours & Travels
+                                </span>
+
+                            </h3>
+
+                        </div>
 
                         <p className="mt-6 max-w-sm text-sm leading-7 text-white/50">
 

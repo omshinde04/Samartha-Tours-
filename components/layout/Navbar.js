@@ -23,6 +23,7 @@ import {
     HiOutlinePhotograph,
     HiOutlinePhone,
 } from "react-icons/hi";
+import Image from "next/image";
 
 /* ══════════════════════════════════════════════════════════════════════
    DESIGN TOKENS  (keep in sync with Hero.jsx)
@@ -103,30 +104,89 @@ function DesktopNav({ activeItem, setActive }) {
             }}>
 
                 {/* ── Logo ── */}
-                <div style={{ position: "relative" }}>
+                <div
+                    style={{
+                        position: "relative",
+                        display: "flex",
+                        alignItems: "center",
+                        gap: "12px",
+                    }}
+                >
+
                     {/* Logo glow halo */}
-                    <div style={{
-                        position: "absolute", inset: -24, borderRadius: "50%",
-                        background: "rgba(201,168,76,0.12)", filter: "blur(28px)",
-                        pointerEvents: "none",
-                    }} />
+                    <div
+                        style={{
+                            position: "absolute",
+                            left: -8,
+                            width: 55,
+                            height: 55,
+                            borderRadius: "50%",
+                            background: "rgba(201,168,76,0.18)",
+                            filter: "blur(18px)",
+                            pointerEvents: "none",
+                        }}
+                    />
+
+
+                    {/* Real Logo */}
+                    <div
+                        style={{
+                            position: "relative",
+                            width: 46,
+                            height: 46,
+                            borderRadius: "50%",
+                            overflow: "hidden",
+                            flexShrink: 0,
+                        }}
+                    >
+                        <Image
+                            src="/images/logo.png"
+                            alt="Shree Swami Samartha Tours & Travels Logo"
+                            fill
+                            priority
+                            sizes="46px"
+                            style={{
+                                objectFit: "contain",
+                            }}
+                        />
+                    </div>
+
+
+                    {/* Brand Text */}
                     <div style={{ position: "relative" }}>
-                        <h1 style={{
-                            fontFamily: "'Cormorant Garamond',serif", fontWeight: 600,
-                            fontSize: "clamp(13px,1.8vw,19px)", color: T.ivory,
-                            letterSpacing: "0.04em", margin: 0, lineHeight: 1.1,
-                        }}>
+
+                        <h1
+                            style={{
+                                fontFamily: "'Cormorant Garamond',serif",
+                                fontWeight: 600,
+                                fontSize: "clamp(12px,1.6vw,18px)",
+                                color: T.ivory,
+                                letterSpacing: "0.04em",
+                                margin: 0,
+                                lineHeight: 1.1,
+                            }}
+                        >
                             Shree Swami Samartha
                         </h1>
-                        <p style={{
-                            fontFamily: "'Outfit',sans-serif", fontWeight: 300,
-                            fontSize: "clamp(6px,0.8vw,8px)", letterSpacing: "0.45em",
-                            textTransform: "uppercase", color: T.gold,
-                            margin: "2px 0 0", lineHeight: 1,
-                        }}>
+
+
+                        <p
+                            style={{
+                                fontFamily: "'Outfit',sans-serif",
+                                fontWeight: 300,
+                                fontSize: "clamp(6px,0.8vw,8px)",
+                                letterSpacing: "0.35em",
+                                textTransform: "uppercase",
+                                color: T.gold,
+                                margin: "3px 0 0",
+                                lineHeight: 1,
+                            }}
+                        >
                             Tours &amp; Travels
                         </p>
+
                     </div>
+
                 </div>
 
                 {/* ── Nav links ── */}
@@ -244,25 +304,76 @@ function MobileTopBar({ onOpen }) {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.9, ease: T.ease }}
         >
-            {/* Logo */}
-            <div>
-                <h1 style={{
-                    fontFamily: "'Cormorant Garamond',serif", fontWeight: 600,
-                    fontSize: 16, color: T.ivory,
-                    letterSpacing: "0.03em", margin: 0, lineHeight: 1.15,
-                }}>
-                    Shree Swami Samartha
-                </h1>
-                <p style={{
-                    fontFamily: "'Outfit',sans-serif", fontWeight: 300,
-                    fontSize: 7, letterSpacing: "0.44em",
-                    textTransform: "uppercase", color: T.gold,
-                    margin: "2px 0 0",
-                }}>
-                    Tours &amp; Travels
-                </p>
-            </div>
+            {/* ── Mobile Logo ── */}
+            <div
+                style={{
+                    display: "flex",
+                    alignItems: "center",
+                    gap: 10,
+                }}
+            >
 
+                {/* Logo Image */}
+                <div
+                    style={{
+                        position: "relative",
+                        width: 38,
+                        height: 38,
+                        borderRadius: "50%",
+                        overflow: "hidden",
+                        flexShrink: 0,
+                        boxShadow: "0 0 18px rgba(201,168,76,0.25)",
+                    }}
+                >
+                    <Image
+                        src="/images/logo.png"
+                        alt="Shree Swami Samartha Tours & Travels Logo"
+                        fill
+                        priority
+                        sizes="38px"
+                        style={{
+                            objectFit: "contain",
+                        }}
+                    />
+                </div>
+
+
+                {/* Text */}
+                <div>
+
+                    <h1
+                        style={{
+                            fontFamily: "'Cormorant Garamond',serif",
+                            fontWeight: 600,
+                            fontSize: 15,
+                            color: T.ivory,
+                            letterSpacing: "0.03em",
+                            margin: 0,
+                            lineHeight: 1.1,
+                        }}
+                    >
+                        Shree Swami Samartha
+                    </h1>
+
+
+                    <p
+                        style={{
+                            fontFamily: "'Outfit',sans-serif",
+                            fontWeight: 300,
+                            fontSize: 7,
+                            letterSpacing: "0.32em",
+                            textTransform: "uppercase",
+                            color: T.gold,
+                            margin: "3px 0 0",
+                            lineHeight: 1,
+                        }}
+                    >
+                        Tours &amp; Travels
+                    </p>
+
+                </div>
+
+            </div>
             {/* Hamburger button */}
             <motion.button
                 onClick={onOpen}
