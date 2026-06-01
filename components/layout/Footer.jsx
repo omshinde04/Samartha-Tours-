@@ -115,7 +115,7 @@ export default function Footer() {
                             {[
                                 {
                                     icon: <FiInstagram />,
-                                    href: "#",
+                                    href: "https://www.instagram.com/_omm.46_?igsh=MWN4Y3RtNXFmcTN5eQ%3D%3D&utm_source=qr",
                                 },
 
                                 {
