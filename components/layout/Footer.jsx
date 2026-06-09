@@ -135,16 +135,25 @@ export default function Footer() {
 
                             {[
                                 {
+                                    name: "Om Instagram",
                                     icon: <FiInstagram />,
                                     href: "https://www.instagram.com/_omm.46_?igsh=MWN4Y3RtNXFmcTN5eQ%3D%3D&utm_source=qr",
                                 },
 
                                 {
+                                    name: "Samartha Journeys",
+                                    icon: <FiInstagram />,
+                                    href: "https://www.instagram.com/samartha_journeys?igsh=azV3MnE4NDB1cmZm&utm_source=qr",
+                                },
+
+                                {
+                                    name: "Facebook",
                                     icon: <FiFacebook />,
                                     href: "#",
                                 },
 
                                 {
+                                    name: "WhatsApp",
                                     icon: <FiMessageCircle />,
                                     href: "https://wa.me/919373545169",
                                 },
@@ -157,12 +166,16 @@ export default function Footer() {
                                     }}
                                     href={item.href}
                                     target="_blank"
+                                    rel="noopener noreferrer"
+                                    title={item.name}
                                     className="flex h-12 w-12 items-center justify-center rounded-full border border-white/10 bg-white/[0.03] text-lg text-white/70 transition hover:border-yellow-500/20 hover:text-yellow-400"
                                 >
 
                                     {item.icon}
+
                                 </motion.a>
                             ))}
+
                         </div>
                     </div>
 

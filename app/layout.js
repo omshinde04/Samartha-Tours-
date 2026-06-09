@@ -36,8 +36,7 @@ export const metadata = {
     "Nashik temple tour", "Nashik family trip", "Nashik weekend tours",
     "Sahyadri trekking trips", "pilgrimage tours Maharashtra",
     "Goa trip from Nashik", "long distance traveller rental",
-    "Maharashtra tours and travels", "wedding traveller booking",
-    "corporate travel Nashik", "group travel Maharashtra"
+    "Maharashtra tours and travels", "corporate travel Nashik", "group travel Maharashtra"
   ],
   authors: [{ name: "Shree Swami Samartha Tours & Travels", url: "https://www.samarthajourneys.in" }],
   creator: "Shree Swami Samartha Tours & Travels",
@@ -51,7 +50,8 @@ export const metadata = {
     other: [
       { rel: "icon", type: "image/png", sizes: "32x32", url: "/favicon-32x32.png" },
       { rel: "icon", type: "image/png", sizes: "16x16", url: "/favicon-16x16.png" },
-      { rel: "mask-icon", url: "/images/logo.png" },
+      { rel: "icon", type: "image/png", sizes: "192x192", url: "/android-chrome-192x192.png" },
+      { rel: "icon", type: "image/png", sizes: "512x512", url: "/android-chrome-512x512.png" },
     ],
   },
   manifest: "/site.webmanifest",
@@ -89,7 +89,7 @@ export const metadata = {
     title: "Force Traveller on Rent Ghoti & Nashik | Shree Swami Samartha Tours",
     description: "Premium AC Force Traveller booking in Ghoti, Nashik & Maharashtra. Shirdi, Igatpuri, Harihar Fort tours. Call +91 9373545169.",
     images: ["/images/logo.png"],
-    creator: "@samarthajourneys",
+    creator: "@samartha_journeys",
   },
   verification: {
     google: "add-your-google-search-console-verification-code-here",
@@ -114,10 +114,10 @@ const schemaData = {
       "@type": ["TravelAgency", "LocalBusiness"],
       "@id": "https://www.samarthajourneys.in/#business",
       name: "Shree Swami Samartha Tours & Travels",
-      alternateName: ["Samartha Tours Ghoti", "Samartha Travels Nashik", "Swami Samartha Travels"],
+      alternateName: ["Samartha Tours Ghoti", "Samartha Travels Nashik", "Swami Samartha Travels", "Samartha Journeys"],
       url: "https://www.samarthajourneys.in",
       telephone: "+919373545169",
-      email: "contact@samarthajourneys.in",
+      email: "samarthatours.in@gmail.com",
       image: {
         "@type": "ImageObject",
         url: "https://www.samarthajourneys.in/images/logo.png",
@@ -150,8 +150,9 @@ const schemaData = {
         { "@type": "State", name: "Maharashtra" },
       ],
       sameAs: [
-        "https://www.instagram.com/_omm.46_",
+        "https://www.instagram.com/samartha_journeys",
         "https://wa.me/919373545169",
+        "https://www.samarthajourneys.in",
       ],
       openingHoursSpecification: {
         "@type": "OpeningHoursSpecification",
@@ -213,7 +214,10 @@ const schemaData = {
         areaServed: "IN",
         availableLanguage: ["English", "Hindi", "Marathi"],
       },
-      sameAs: ["https://www.instagram.com/_omm.46_"],
+      sameAs: [
+        "https://www.instagram.com/samartha_journeys",
+        "https://wa.me/919373545169",
+      ],
     },
     {
       "@type": "FAQPage",
@@ -253,6 +257,17 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+        <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
+        <meta name="theme-color" content="#0e0d0b" />
+        <meta name="mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-capable" content="yes" />
+        <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+        <meta name="apple-mobile-web-app-title" content="Samartha Journeys" />
+        <meta name="application-name" content="Samartha Journeys" />
+        <meta name="format-detection" content="telephone=yes" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
       </head>
       <body className={`${sora.variable} ${poppins.variable}`}>
