@@ -2,6 +2,7 @@ import "./globals.css";
 import { Sora, Poppins } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
+import FloatingContactBar from "@/components/ui/FloatingContactBar";
 
 const sora = Sora({ subsets: ["latin"], variable: "--font-sora" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], variable: "--font-poppins" });
@@ -274,6 +275,7 @@ export default function RootLayout({ children }) {
         <Navbar />
         {children}
         <Footer />
+        <FloatingContactBar />
       </body>
     </html>
   );

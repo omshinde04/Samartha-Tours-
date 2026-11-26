@@ -49,28 +49,33 @@ export default function sitemap() {
         },
 
 
-        // future ranking pages
+        // High-Intent Commercial Ranking Landing Pages
         {
             url: `${baseUrl}/force-traveller-on-rent-ghoti`,
             lastModified,
             changeFrequency: "weekly",
-            priority: 0.9,
+            priority: 0.95,
         },
-
 
         {
             url: `${baseUrl}/force-traveller-on-rent-nashik`,
             lastModified,
             changeFrequency: "weekly",
-            priority: 0.9,
+            priority: 0.95,
         },
-
 
         {
             url: `${baseUrl}/shirdi-tour-package`,
             lastModified,
             changeFrequency: "weekly",
-            priority: 0.8,
+            priority: 0.9,
+        },
+
+        {
+            url: `${baseUrl}/igatpuri-bhandardara-tour-package`,
+            lastModified,
+            changeFrequency: "weekly",
+            priority: 0.9,
         },
 
 
