@@ -3,6 +3,7 @@ import { Sora, Poppins } from "next/font/google";
 import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import FloatingContactBar from "@/components/ui/FloatingContactBar";
+import MonetagAds from "@/components/ui/MonetagAds";
 
 const sora = Sora({ subsets: ["latin"], variable: "--font-sora" });
 const poppins = Poppins({ subsets: ["latin"], weight: ["300", "400", "500", "600", "700"], variable: "--font-poppins" });
@@ -96,6 +97,7 @@ export const metadata = {
     google: "add-your-google-search-console-verification-code-here",
   },
   other: {
+    monetag: "6fda4efe831f5f2395e88e36deebe3a3",
     "geo.region": "IN-MH",
     "geo.placename": "Ghoti, Nashik, Maharashtra",
     "geo.position": "19.7167;73.6833",
@@ -269,6 +271,7 @@ export default function RootLayout({ children }) {
         <meta name="apple-mobile-web-app-title" content="Samartha Journeys" />
         <meta name="application-name" content="Samartha Journeys" />
         <meta name="format-detection" content="telephone=yes" />
+        <meta name="monetag" content="6fda4efe831f5f2395e88e36deebe3a3" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }} />
       </head>
       <body className={`${sora.variable} ${poppins.variable}`}>
@@ -276,6 +279,7 @@ export default function RootLayout({ children }) {
         {children}
         <Footer />
         <FloatingContactBar />
+        <MonetagAds />
       </body>
     </html>
   );
